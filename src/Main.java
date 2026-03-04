@@ -19,8 +19,9 @@ public class Main {
                 System.out.print("*");
             }
 
-            // move to next line
             System.out.println();
+
+            //da
         }
     }
 }
